@@ -1,0 +1,5 @@
+{
+  "name": "PDF Batch Cropper",
+  "description": "Select multiple PDF files, define a crop area on the first page, and apply that crop to all pages of every selected PDF. All processing is done securely in your browser, ensuring your files never leave your computer.",
+  "requestFramePermissions": []
+}
